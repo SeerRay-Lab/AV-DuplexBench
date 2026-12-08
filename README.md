@@ -4,6 +4,7 @@
 
 - `anno/`: JSONL annotations organized into nine task categories.
 - `eval_code/`: Scripts for audio transcription, task matching, semantic role annotation, interruption judgment, and metric calculation.
+Videos are at [huggingface](https://huggingface.co/datasets/SeerRay-Lab/AV_DuplexBench).
 
 ## Preparing for Evaluation
 
