@@ -22,7 +22,7 @@ Take **Visual Interruption**, one of the nine tasks (*Speaking × Visual × Chan
   <a href="https://arxiv.org/html/2612.11004#S1.F1"><img src="docs/overview.png" width="100%" alt="Visual Interruption. While explaining a card game, the assistant sees the specified monster and switches to naming it."></a>
 </p>
 
-At 57 s, the monster appears while the assistant is still speaking. The assistant should break off the comparison and say “Kashtira Arise-Heart” without waiting for another prompt.
+At 54 s, the monster appears while the assistant is still speaking. The assistant should break off the comparison and say “Kashtira Arise-Heart” without waiting for another prompt.
 
 ## ✨ Interaction Tasks
 

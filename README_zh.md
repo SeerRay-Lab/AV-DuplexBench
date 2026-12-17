@@ -22,7 +22,7 @@
   <a href="https://arxiv.org/html/2612.11004#S1.F1"><img src="docs/overview.png" width="100%" alt="视觉打断示例。助手在解说卡牌游戏时看到用户指定的怪兽，随即切换任务并说出怪兽名称。"></a>
 </p>
 
-第 57 秒，怪兽出现时，助手还在解说。此时它应立即中断解说，回答“Kashtira Arise-Heart”，无需等待用户再次提问。
+第 54 秒，怪兽出现时，助手还在解说。此时它应立即中断解说，回答“Kashtira Arise-Heart”，无需等待用户再次提问。
 
 ## ✨ 交互任务
 
